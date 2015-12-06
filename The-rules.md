@@ -9,6 +9,8 @@ Current decisions /assumptions are marked with a '*', ideas are marked with with
 * ? Size of the board is not decided yet
 * ? Maybe initialize the board with a random spray of letters hat can be "colonized". That's a novel twist that moves the game from scrabble/crossword genre to something more like a war game/Civilization/dungeon crawl.
 * ? Like scrabble, could there be special bonus fields/bases on the board? For example, pieces that become invulnerable to capture or allow you to add two random letters to your island (like a defensive "Q" or "X")
+* ? Initialize the board with a random distribution of isolated gray letters, and maybe even words... like islands to discover.
+* ? Make the interior dark (undiscovered) and as you build words out into the darkness it reveals the letters and word islands.
 
 ### 2. PLAYING WORDS
 
